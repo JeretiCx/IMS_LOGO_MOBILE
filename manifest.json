@@ -5,8 +5,9 @@
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#111518",
-  "theme_color": "#f28c28",
+  "theme_color": "#111518",
   "icons": [
     {
       "src": "./LOGO%20MOBILE%20V1.png",
