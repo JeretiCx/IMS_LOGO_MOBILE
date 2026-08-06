@@ -32,6 +32,11 @@
     href="./icon-512.png"
   >
 
+  <link
+    rel="shortcut icon"
+    href="./icon-512.png"
+  >
+
   <meta
     name="apple-mobile-web-app-capable"
     content="yes"
@@ -179,7 +184,10 @@
     >
 
     <h1>IMS Argentina</h1>
-    <p id="statusText">Abriendo la aplicación…</p>
+
+    <p id="statusText">
+      Abriendo la aplicación…
+    </p>
 
     <div
       id="loader"
@@ -209,18 +217,26 @@
     const statusText =
       document.getElementById("statusText");
 
+    const isStandalone =
+      window.matchMedia("(display-mode: standalone)").matches ||
+      window.navigator.standalone === true;
+
     openButton.href = IMS_APP_URL;
 
-    window.setTimeout(function () {
-      window.location.replace(IMS_APP_URL);
-    }, 700);
+    if (isStandalone) {
+      statusText.textContent =
+        "Abriendo IMS Argentina…";
 
-    window.setTimeout(function () {
+      window.setTimeout(function () {
+        window.location.replace(IMS_APP_URL);
+      }, 700);
+    } else {
       loader.style.display = "none";
       openButton.style.display = "block";
+
       statusText.textContent =
-        "Si la app no se abrió automáticamente, tocá el botón.";
-    }, 4000);
+        "Agregá esta página a la pantalla de inicio para instalar IMS.";
+    }
   </script>
 </body>
 </html>
