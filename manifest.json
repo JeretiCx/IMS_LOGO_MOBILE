@@ -1,0 +1,25 @@
+{
+  "id": "/IMS_LOGO_MOBILE/",
+  "name": "IMS Argentina",
+  "short_name": "IMS",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111518",
+  "theme_color": "#111518",
+  "icons": [
+    {
+      "src": "./LOGO%20MOBILE%20V1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./LOGO%20MOBILE%20V1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
