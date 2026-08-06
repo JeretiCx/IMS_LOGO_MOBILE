@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <title>IMS Argentina</title>
+
+  <link rel="manifest" href="./manifest.json">
+
+  <link
+    rel="apple-touch-icon"
+    href="./LOGO%20MOBILE%20V1.png"
+  >
+
+  <meta
+    name="apple-mobile-web-app-capable"
+    content="yes"
+  >
+
+  <meta
+    name="apple-mobile-web-app-status-bar-style"
+    content="black-translucent"
+  >
+
+  <meta
+    name="apple-mobile-web-app-title"
+    content="IMS"
+  >
+
+  <meta
+    name="theme-color"
+    content="#111518"
+  >
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      background: #111518;
+    }
+
+    body {
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    img {
+      width: 160px;
+      max-width: 60vw;
+      border-radius: 28px;
+    }
+
+    p {
+      margin-top: 20px;
+      color: #c7cbce;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <img
+      src="./LOGO%20MOBILE%20V1.png"
+      alt="IMS Mobile"
+    >
+
+    <p>Abriendo IMS Argentina…</p>
+  </main>
+
+  <script>
+    const IMS_APP_URL = "PEGÁ_ACÁ_EL_LINK_EXEC_DE_TU_APP";
+
+    window.location.replace(IMS_APP_URL);
+  </script>
+</body>
+</html>
